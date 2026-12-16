@@ -7,14 +7,14 @@
   <ItemGroup>
     <PackageVersion Include="MinVer" Version="8.0.0" />
     <PackageVersion Include="Nullean.Argh" Version="0.30.3" />
-    <PackageVersion Include="NuGet.Versioning" Version="8.0.0" />
+    <PackageVersion Include="NuGet.Versioning" Version="8.0.1" />
     <PackageVersion Include="Octokit" Version="14.0.0" />
   </ItemGroup>
 
   <!-- build/scripts -->
   <ItemGroup>
     <!-- under CPM the F# SDK adds no implicit FSharp.Core; Runna.Fs needs 11.0.100 or later -->
-    <PackageVersion Include="FSharp.Core" Version="11.0.101" />
+    <PackageVersion Include="FSharp.Core" Version="11.0.102" />
     <!-- brings Proc and Proc.Fs -->
     <PackageVersion Include="Runna.Fs" Version="0.2.1" />
   </ItemGroup>
